@@ -1,7 +1,7 @@
 Welcome to the SampleSeleniumPOMFramework wiki!
 This framework is designed to kick start automation in any team,using Selenium Webdriver and C# with NUnit 2.6.4. framework. It is designed using Selenium Page Object model(POM) concept. 
 
-I have also written some reusable methods, which can be very useful.  Which are available in SeleniumUtilities.dll  and which is also referred in the references.  This dll contains lots of regularly used methods. Below is the list for the same.  
+I have also written some reusable methods, which can be very useful.  Which are available in SeleniumUtilities.dll  and which is also referred in the references.  This dll contains lots of regularly used methods. Below is the list for the same(This list will be updated from time to time as on when I add new methods) 
 
       `  public static string dateTimeStamp { get; }`
         `public static void AcceptAndCloseAlert();`
