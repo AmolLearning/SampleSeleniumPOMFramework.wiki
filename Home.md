@@ -4,9 +4,11 @@ Welcome to the SampleSeleniumPOMFramework wiki!
 This framework is designed to kick start automation in any team,using Selenium Webdriver and C# with NUnit 2.6.4. framework. It is designed using Selenium Page Object model(POM) concept. 
 
 **Frame work Components:**
+
+
 Please refer below image for framework components
 
-* Selenium WebDriver Utilities: This module has around 70 generic methods to interact with UI elements All these methods can be readily used by any project. E.g. NavigateToURL( ), Click( ),GetText( ) etc..
+* Selenium WebDriver Utilities: This module has around 50+ generic methods to interact with UI elements All these methods can be readily used by any project. E.g. NavigateToURL( ), Click( ), GetText( ) etc..
 
 * Application Page Repository (POM): It has various class pages  with UI elements and corresponding methods for various pages in web application
 
@@ -31,7 +33,11 @@ Please refer below image for framework components
 
 * SpecFlow Integration: In case required in future, using this module, test cases can be easily migrated to spec flow. 
 
+
+
 **Folder Structure:**
+![Folder Structure](https://github.com/AmolLearning/DocumentationImages/blob/master/Folder%20Structure.PNG)
+
 
 **Reusable Methods:**
 I have also written some reusable methods, which can be very useful.  Which are available in SeleniumUtilities.dll  and which is also referred in the references.  This dll contains lots of regularly used methods. Below is the list for the same(This list will be updated from time to time as on when I add new methods) 
