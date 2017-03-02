@@ -8,7 +8,7 @@ Using this framework you can save at least a week to do initial setup and buildi
 
 You just need to download this repository, Open the project in Visual Studio,compile it and then you are ready start automation for your project!!
 
-I have created some sample POM Pages and test cases by using http://phptravels.net/ demo site. This will give you good understanding on how to proceed further with automation of your project. In case of any queries feel free to communicate with me using comments section.
+I have created some sample POM Pages and test cases by using http://phptravels.net/ demo site. This will give you good understanding on how to proceed further with automation of your project. In case of any queries feel free to communicate with me using comments section.Enjoy Automating....
 
 ![Test Automation](https://github.com/AmolLearning/DocumentationImages/blob/master/HomePage.PNG)
 
