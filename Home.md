@@ -6,6 +6,8 @@ This framework is designed to kick start automation in any team, using Selenium 
 
 
 
-[Go TO Next Page](https://github.com/AmolLearning/SampleSeleniumPOMFramework/wiki/Framework-Components)
+
+
+[Go To Next Page](https://github.com/AmolLearning/SampleSeleniumPOMFramework/wiki/Framework-Components)
 
   
