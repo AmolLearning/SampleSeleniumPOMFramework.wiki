@@ -16,6 +16,6 @@ Enjoy Automating!!!!
 
 
 
-[Go To Next Page](https://github.com/AmolLearning/SampleSeleniumPOMFramework/wiki/Framework-Components)
+[Go To Next Page](https://github.com/AmolLearning/SampleSeleniumPOMFramework/wiki/A.1-Framework-Components)
 
   
