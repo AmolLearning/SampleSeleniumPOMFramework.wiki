@@ -28,4 +28,4 @@ Please refer below image for framework components
 
 * SpecFlow Integration: In case required in future, using this module, test cases can be easily migrated to spec flow. 
 
-[Go To Next Page](https://github.com/AmolLearning/SampleSeleniumPOMFramework/wiki/Project-Folder-Structure)
+[Go To Next Page](https://github.com/AmolLearning/SampleSeleniumPOMFramework/wiki/A.2-Project-Folder-Structure)
